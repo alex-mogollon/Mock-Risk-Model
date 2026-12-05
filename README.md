@@ -2,6 +2,7 @@
 
 A Python notebook for pricing and stress-testing a mock multi-asset portfolio (equities, ETFs, crypto, cash, and long-dated options). The portfolio's composition takes inspiration from the long AI / megacap tech + macro/inflation hedge style of portfolio that has become common among fund managers in the mid 2020s. 
 
+---
 
 ### Mock Portfolio Holdings
 
