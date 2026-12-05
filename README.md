@@ -1,8 +1,22 @@
 # Multi-Asset Portfolio Risk & Options Model
 
-A Python notebook for pricing and stress-testing a mock multi-asset portfolio (equities, ETFs, crypto, cash, and long-dated options). It pulls live market data, prices options with a tweaked Black-Scholes formula, runs market shock scenarios, and simulates forward portfolio outcomes using Monte Carlo simulations. The holdings take inspiration from the long AI / megacap tech + macro/inflation hedge style of portfolio that has become common among fund managers in the mid 2020s.
+A Python notebook for pricing and stress-testing a mock multi-asset portfolio (equities, ETFs, crypto, cash, and long-dated options). The portfolio's composition takes inspiration from the long AI / megacap tech + macro/inflation hedge style of portfolio that has become common among fund managers in the mid 2020s. 
 
 ---
+
+## Mock Portfolio Holdings
+
+- **AAPL** (Apple Inc.)
+- **NVDA** (NVIDIA)
+- **GOOGL** (Alphabet)
+- **SNDK** (Sandisk)
+- **TCEHY** (Tencent)
+- **AGM** (AGM Corp)
+- **AAAU** (Goldman Sachs Physical Gold ETF)
+- **AAPL Dec 17, 2027 $300 Call**
+- **AAPL Dec 17, 2027 $280 Put**
+- **BTC** (Bitcoin)
+- **Cash / Treasury Money Market Funds**
 
 ## Topics Covered
 
