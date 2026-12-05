@@ -16,7 +16,7 @@ A Python notebook for pricing and stress-testing a mock multi-asset portfolio (e
 - **AAPL Dec 17, 2027 $300 Call**
 - **AAPL Dec 17, 2027 $280 Put**
 - **BTC** (Bitcoin)
-- **Cash / Treasury Money Market Funds**
+- **Cash / SPAXX**
 
 ### Topics Covered
 
